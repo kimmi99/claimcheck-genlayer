@@ -25,3 +25,6 @@ ClaimCheck is an original GenLayer Intelligent Contract that fact-checks a claim
 ## Try it
 
 Open the website to prepare the arguments, deploy `claimcheck.py` in GenLayer Studio with a name such as `ClaimCheck`, call `check_claim`, then read `get_summary` and `get_last_result`.
+
+## Fix after steward review (16 Dec 2026)
+Deterministic evidence gate inside the compared function: SUPPORTED/CONTRADICTED is stored only if the model's quoted evidence is a verbatim substring of the fetched source, and SUPPORTED additionally requires every number/date in the claim to literally appear in the source. Otherwise the verdict is downgraded to UNCLEAR before validator comparison.
